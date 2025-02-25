@@ -73,6 +73,11 @@ graph TB
 ## Testing
 
 - Basic functionality of the QNN backend has been verified on Android, Linux, and Windows platforms using `test-backend-ops`—this is integrated into the [pipeline](https://github.com/chraac/llama-cpp-qnn-builder) for each commit node of the `dev-refactoring` branch.
+
+  | Platform | rest-backend-ops |
+  | -- | -- |
+  | Android | ![2ac8fce111ee0047a5a8b43808047ff2](https://github.com/user-attachments/assets/8a534661-c9b1-4e98-8128-27ed00a7b971) |
+
 - Proper graph creation and execution paths are confirmed through detailed log messages.
 - Memory registration and cleanup within tensor binding functions have been thoroughly checked.
 
