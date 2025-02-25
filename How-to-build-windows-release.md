@@ -1,3 +1,5 @@
+## Build with Visual Studio 2022
+
 1. Download Qualcomm AI Engine Direct SDK, from [here](https://www.qualcomm.com/developer/software/qualcomm-ai-engine-direct-sdk), and then extract it into a folder 
 
 1. Install the latest Visual Studio, make sure `clang` toolchain and 'cmake' are installed
