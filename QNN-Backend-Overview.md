@@ -84,7 +84,7 @@ graph TB
 
 ## Future development
 
-- Further feature support and device-specific optimizations are planned (see also the [project backlog](https://github.com/users/chraac/projects/2/views/3)).Some TODOs remain (e.g., additional feature support or specific device optimizations).
+- Further feature support and device-specific optimizations are planned (see also the [project backlog](https://github.com/users/chraac/projects/2/views/3)).
 - Future iterations will add support for quantization data types, with efforts underway to map GGML's block quantization structure into QNN.
 
 ## Resources
