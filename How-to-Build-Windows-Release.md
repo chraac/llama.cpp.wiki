@@ -1,3 +1,5 @@
+This guide describes the steps to build a Windows release of the project.
+
 ## Build with Visual Studio 2022
 
 1. Download Qualcomm AI Engine Direct SDK, from [here](https://www.qualcomm.com/developer/software/qualcomm-ai-engine-direct-sdk), and then extract it into a folder 
