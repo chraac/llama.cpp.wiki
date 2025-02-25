@@ -1,4 +1,4 @@
-This guide describes the steps to build a Windows release of the project.
+This guide describes the steps to build a Android/Windows release of the QNN backend.
 
 ## Android
 
