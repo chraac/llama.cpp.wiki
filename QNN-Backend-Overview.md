@@ -101,4 +101,4 @@ graph TB
 [qnn backend](https://github.com/users/chraac/projects/2)
 
 ### [Pipeline](https://github.com/chraac/llama-cpp-qnn-builder) 
-[![Docker Builder](https://github.com/chraac/llama-cpp-qnn-builder/actions/workflows/build_and_run_tests.yml/badge.svg)](https://github.com/chraac/llama-cpp-qnn-builder/actions/workflows/build_and_run_tests.yml)
+[![Build and run tests](https://github.com/chraac/llama-cpp-qnn-builder/actions/workflows/build_and_run_tests.yml/badge.svg)](https://github.com/chraac/llama-cpp-qnn-builder/actions/workflows/build_and_run_tests.yml)
