@@ -83,10 +83,11 @@ graph TB
 
 - Proper graph creation and execution paths are confirmed through detailed log messages.
 - Memory registration and cleanup within tensor binding functions have been thoroughly checked.
-- Running animates of each platform is list below
-  | Platform | Soc | Model | Gifs | Origin video |
+- Table below shows GIFs of qnn backend running on different platforms
+  | Platform | Soc | Model | Gif | Origin video |
   | -- | -- | -- | -- | -- |
   | Android | 8 Gen 2 | llama-3-8B-Instruct-Q4_K_M | ![Recording_Muted_hevc_14_126_640](https://github.com/user-attachments/assets/44941527-0256-44f8-9a6a-a6ae35de5c95) | [Recording_Muted_hevc.mp4](https://drive.google.com/file/d/1tn66yHr4IlTDLgnrGi49Lize8n-OTSIW/view?usp=sharing) |
+  | Windows | TODO | 
 
 ## Current state
 
