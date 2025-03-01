@@ -1,5 +1,7 @@
 ## Summary 
 
+![Recording_Muted_hevc_14_126_640](https://github.com/user-attachments/assets/4a446448-851e-4131-8a90-5329a078c54f)
+
 This fork is based on zhouwg's [initial PR](https://github.com/ggml-org/llama.cpp/pull/6869) and performs further refactoring and improvements to introduce support for the Qualcomm QNN backend to GGML.
 
 This backend is organized into three distinct integration layers:
