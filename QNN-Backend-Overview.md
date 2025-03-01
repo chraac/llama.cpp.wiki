@@ -1,7 +1,5 @@
 ## Summary 
 
-![Recording_Muted_hevc_14_126_640](https://github.com/user-attachments/assets/4a446448-851e-4131-8a90-5329a078c54f)
-
 This fork is based on zhouwg's [initial PR](https://github.com/ggml-org/llama.cpp/pull/6869) and performs further refactoring and improvements to introduce support for the Qualcomm QNN backend to GGML.
 
 This backend is organized into three distinct integration layers:
@@ -85,6 +83,10 @@ graph TB
 
 - Proper graph creation and execution paths are confirmed through detailed log messages.
 - Memory registration and cleanup within tensor binding functions have been thoroughly checked.
+- Running animates of each platform is list below
+  | Platform | Soc | Model | Gifs | Origin video |
+  | -- | -- | -- | -- | -- |
+  | Android | 8 Gen 2 | llama-3-8B-Instruct-Q4_K_M | ![Recording_Muted_hevc_14_126_640](https://github.com/user-attachments/assets/44941527-0256-44f8-9a6a-a6ae35de5c95) | [Recording_Muted_hevc.mp4](https://drive.google.com/file/d/1tn66yHr4IlTDLgnrGi49Lize8n-OTSIW/view?usp=sharing) |
 
 ## Current state
 
