@@ -87,7 +87,7 @@ graph TB
   | Platform | Soc | Model | Gif | Origin video |
   | -- | -- | -- | -- | -- |
   | Android | 8 Gen 2 | llama-3-8B-Instruct-Q4_K_M | ![Recording_Muted_hevc_14_126_640](https://github.com/user-attachments/assets/44941527-0256-44f8-9a6a-a6ae35de5c95) | [Recording_Muted_hevc.mp4](https://drive.google.com/file/d/1tn66yHr4IlTDLgnrGi49Lize8n-OTSIW/view?usp=sharing) |
-  | Windows | TODO | 
+  | Windows | To be Fill | 
 
 ## Current state
 
