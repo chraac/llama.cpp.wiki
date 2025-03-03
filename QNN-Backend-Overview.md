@@ -70,6 +70,10 @@ graph TB
   - Comprehensive QNN instance initialization supports API negotiation, enhanced error handling, and detailed device property logging.
   - Detailed logs (chipset description, HTP architecture, VTCM memory size) facilitate debugging and performance tuning.
 
+## Build
+
+For build instructions please refer to [this page](https://github.com/chraac/llama.cpp/wiki/How-to-Build)
+
 ## Testing
 
 - Basic functionality of the QNN backend has been verified on Android, Linux, and Windows platforms using `test-backend-ops`—this is integrated into the [pipeline](https://github.com/chraac/llama-cpp-qnn-builder) for each commit node of the `dev-refactoring` branch.
