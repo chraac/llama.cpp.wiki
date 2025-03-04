@@ -5,7 +5,7 @@ This guide describes the steps to build a Android/Windows release of the QNN bac
 1. Install latest docker engine follow the official steps: [Install Docker Engine](https://docs.docker.com/engine/install/)
 1. Clone my [llama-cpp-qnn-builder](https://github.com/chraac/llama-cpp-qnn-builder) repo (please update to latest `main` since we're using NDK r23, and there're some optimization flag not correctly applied in `Release` build, see: https://github.com/android/ndk/issues/1740)
 1. In builder folder, run `docker\docker_compose_compile_and_share.sh` 
-1. Console output will look like this one, and exectualbe is located at `build_qnn_arm64-v8a`
+1. Console output will look like this one, and exectualbe is located at `build_qnn_arm64-v8a\bin\`
   ![image](https://github.com/user-attachments/assets/101a97be-efdf-455d-9d3c-a593311e144a)
 
 ## Windows
