@@ -1,5 +1,3 @@
-# Hexagon NPU FastRPC Backend for GGML
-
 ## Overview
 
 The Hexagon NPU FastRPC backend provides hardware acceleration for GGML operations using Qualcomm's Hexagon NPU capabilities. This backend is **built entirely from scratch using Qualcomm's FastRPC framework**, providing a low-level alternative to QNN SDK-based implementations. By bypassing high-level abstractions and programming directly with HVX intrinsics, it is designed to offload compute-intensive operations from the CPU to Qualcomm's specialized Hexagon NPU hardware, enabling maximum performance and power efficiency for machine learning workloads on Snapdragon platforms.
