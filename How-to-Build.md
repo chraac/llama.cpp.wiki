@@ -40,12 +40,3 @@ This guide describes the steps to build a Android/Windows release of the QNN bac
 ![Image](https://github.com/user-attachments/assets/be4afbc8-78be-457d-9498-53fb7ec43578)
 
 1. In `Build` menu, tap `Build All`, output file are located at `build-arm64-windows-llvm-debug\bin\`
-
-1. Please copy those files from sdk lib directory (at `qairt\2.31.0.250130\lib\aarch64-windows-msvc\`) to the output directory before run:
-```bash
-QnnSystem.dll
-QnnCpu.dll
-QnnGpu.dll
-QnnHtp.dll
-QnnHtp*.dll
-```
