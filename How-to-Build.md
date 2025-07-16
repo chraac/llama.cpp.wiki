@@ -117,6 +117,8 @@ If you already have the Hexagon SDK extracted on your machine:
    ENV ANDROID_ROOT_DIR=${ANDROID_NDK_HOME}/
 
    RUN mkdir -p ${HEXAGON_SDK_PATH}
+   ARG LOCAL_SDK_PATH
+   ADD ${LOCAL_SDK_PATH} ${HEXAGON_SDK_PATH}/6.3.0.0
 
    # Install required dependencies
    RUN apt update && apt install -y \
@@ -140,36 +142,35 @@ If you already have the Hexagon SDK extracted on your machine:
 
    ```bash
    #!/bin/bash
-   
+
    # Check if SDK path is provided
    if [ -z "$1" ]; then
-     echo "Usage: $0 /path/to/hexagon/sdk/6.3.0.0"
-     exit 1
+   echo "Usage: $0 /path/to/hexagon/sdk/6.3.0.0"
+   exit 1
    fi
-   
+
    SDK_PATH="$1"
-   
+
    # Check if SDK path exists
    if [ ! -d "$SDK_PATH" ]; then
-     echo "Error: SDK path does not exist: $SDK_PATH"
-     exit 1
+   echo "Error: SDK path does not exist: $SDK_PATH"
+   exit 1
    fi
-   
-   # Build the Docker image
-   docker build -f Dockerfile.hexagon_sdk.local -t llama-cpp-qnn-hexagon:local .
-   
+
+   # Build the Docker image with SDK embedded
+   docker build -f Dockerfile.hexagon_sdk.local --build-arg LOCAL_SDK_PATH="$SDK_PATH" -t llama-cpp-qnn-hexagon:embedded .
+
    # Create a Docker Compose configuration file
    cat > docker-compose.hexagon.yml << EOF
    version: '3'
    services:
-     hexagon-builder:
-       image: llama-cpp-qnn-hexagon:local
-       volumes:
-         - $SDK_PATH:/local/mnt/workspace/Qualcomm/Hexagon_SDK/6.3.0.0
+   hexagon-builder:
+      image: llama-cpp-qnn-hexagon:embedded
+      volumes:
          - ./:/workspace
-       working_dir: /workspace
+      working_dir: /workspace
    EOF
-   
+
    echo "Setup complete! Use the following command to compile with Hexagon support:"
    echo "./docker/docker_compose_compile.sh --enable-hexagon-backend"
    ```
